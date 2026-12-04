@@ -133,3 +133,7 @@ NDJSON schema reference: `docs/schema/ndjson/v1.md`
 - `scan.bootstrap_since = "45d"`
 
 Use `--deep` to enable patch-id equivalence (slower, higher recall); default runs include canonical reverts + linked-fix trailers only.
+
+---
+
+*Built by [CMD+RVL](https://cmdrvl.com) ([open-source CLI suite](https://cmdrvl.com/tools/) · [hosted MCP servers](https://cmdrvl.com/mcp-servers/)).*
